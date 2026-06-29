@@ -44,6 +44,17 @@ Priority order when annotating:
 
 For example, a post titled "This sunscreen keeps breaking me out. Any alternatives?" would be labeled recommendation, because the user's goal is to receive recommendations rather than vent.
 
+Examples in posts.csv
+1. Talks about haul and then asks question
+"These are what I've picked up both offline in Japan and from Qoo10 recently. I finally got around to buying a bunch of products that people kept recommending, especially for summer. Products:    Hatomugi Skin Conditioning Milk    Suisai Beauty Clear Powder Wash    Pelican Soap Hip Care Scrub Soap    Fino Premium Touch Smoothing & Moisturizing Hair Oil    Dove Osmanthus Creamy Body Scrub    Biore Cooling Body Mist    BCL Nail Nail Cuticle Repair Serum    Quality 1st Derma Laser Super Ceramide 100 Mask    ANUX(Name banned in this sub) Azelaic Acid 15+ Cica Serum    BCL Blondy Me Hair Milk Oil    Urbanand City Breeze 32° Facial Spray Hopefully I'll get around to reviewing all of them over the next few weeks. Most of these seem to be pretty popular in Japan or were recommended to me as good summer products, so I figured I'd give them a try.Has anyone here used any of these before? Would love to hear what you thought, or if there's anything I should try first. " 
+ - Decison: Question. The question has higher priority over the haul details (review).
+2. Compliments a product and then asks question
+"I love the Judydoll Classic Iron Mascara… but how do you get it off?!"
+ - Decision: Question. Main goal of post is to figure out how to remove the mascara, not complimenting the mascara (review)
+3. Complaints about a brand
+"do not buy from Tirtir, they missed packing 1 item I ordered, and never replied, claiming its been 5 months so its “out of policy”"
+ - Decision: Rant. Complaints about the brand is not a review, its a rant
+
 ## Data collection 
 <!-- Where will you collect examples? How many per label? What will you do if a label is underrepresented after 200 examples? -->
 Posts will be collected from r/AsianBeauty using Reddit's search and filtering tools.
